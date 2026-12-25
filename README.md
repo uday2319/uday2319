@@ -38,7 +38,7 @@ AI/ML enthusiast focused on Deep Learning, NLP, Generative AI, and LLMs. Interes
 > Click any project to expand it.
 
 <details>
-<summary><b>🤖 AssistIQ: AI Customer Support Agent</b> · an agent that can safely refund and cancel orders</summary>
+<summary><b> AssistIQ: AI Customer Support Agent</b> · an agent that can safely refund and cancel orders</summary>
 <br/>
 
 Most support bots either only answer FAQs or call backend actions directly, which lets a customer trick them into refunding the wrong order. AssistIQ resolves refunds and cancellations itself, but **the AI decides what the customer wants and the code decides what is allowed.**
@@ -54,7 +54,7 @@ Most support bots either only answer FAQs or call backend actions directly, whic
 </details>
 
 <details>
-<summary><b>💰 Financial LLM Fine-Tuning</b> · TinyLlama 1.1B adapted for finance with LoRA and QLoRA</summary>
+<summary><b> Financial LLM Fine-Tuning</b> · TinyLlama 1.1B adapted for finance with LoRA and QLoRA</summary>
 <br/>
 
 General-purpose LLMs often give weak answers in specialized domains. This project fine-tunes **TinyLlama 1.1B Chat** to answer finance questions about **inflation, SIP, mutual funds, stocks, bonds, income tax, GST, insurance, PPF and NPS**.
@@ -70,7 +70,7 @@ General-purpose LLMs often give weak answers in specialized domains. This projec
 </details>
 
 <details>
-<summary><b>📄 MultiRAG</b> · question answering over research papers</summary>
+<summary><b> MultiRAG</b> · question answering over research papers</summary>
 <br/>
 
 A Retrieval-Augmented Generation system that answers questions about research papers **using only the retrieved text as evidence**, which reduces hallucinated answers.
@@ -86,7 +86,7 @@ A Retrieval-Augmented Generation system that answers questions about research pa
 </details>
 
 <details>
-<summary><b>🧭 CityWise</b> · AI travel planner from a single sentence</summary>
+<summary><b> CityWise</b> · AI travel planner from a single sentence</summary>
 <br/>
 
 Describe your trip in your own words, for example *"I love ancient forts and local street food"*, and CityWise builds a full **day-by-day plan** with real places, road routes, restaurants and hotels.
@@ -103,7 +103,7 @@ Describe your trip in your own words, for example *"I love ancient forts and loc
 </details>
 
 <details>
-<summary><b>🧠 Mini-GPT from Scratch</b> · a GPT-style language model built from scratch</summary>
+<summary><b> Mini-GPT from Scratch</b> · a GPT-style language model built from scratch</summary>
 <br/>
 
 A minimal GPT built in PyTorch **without high-level LLM libraries**, to understand how modern language models work internally.
@@ -119,7 +119,7 @@ A minimal GPT built in PyTorch **without high-level LLM libraries**, to understa
 </details>
 
 <details>
-<summary><b>💼 Job Recommendation System</b> · skill-based job matching as a production-style API</summary>
+<summary><b> Job Recommendation System</b> · skill-based job matching as a production-style API</summary>
 <br/>
 
 An end-to-end ML application that recommends relevant jobs based on a user's skills. It focuses on **building, testing, containerizing and deploying** a model, not just training one.
@@ -135,7 +135,7 @@ An end-to-end ML application that recommends relevant jobs based on a user's ski
 </details>
 
 <details>
-<summary><b>🏥 Health Insurance Premium Predictor</b> · predicts medical insurance cost</summary>
+<summary><b> Health Insurance Premium Predictor</b> · predicts medical insurance cost</summary>
 <br/>
 
 A regression model that estimates insurance premiums from **age, BMI, gender, number of children, region and smoking status**, served in a Streamlit app.
@@ -150,7 +150,7 @@ A regression model that estimates insurance premiums from **age, BMI, gender, nu
 </details>
 
 <details>
-<summary><b>👥 Employee Attrition Tracker</b> · predicts which employees are likely to leave</summary>
+<summary><b> Employee Attrition Tracker</b> · predicts which employees are likely to leave</summary>
 <br/>
 
 An ML model that predicts employee attrition, served through a FastAPI `/predict` endpoint and **deployed live on Render**.
@@ -165,7 +165,7 @@ An ML model that predicts employee attrition, served through a FastAPI `/predict
 </details>
 
 <details>
-<summary><b>🖼️ CNN Image Classification from Scratch</b> · CIFAR-10 classifier</summary>
+<summary><b> CNN Image Classification from Scratch</b> · CIFAR-10 classifier</summary>
 <br/>
 
 A convolutional neural network built from scratch to classify **CIFAR-10** images into 10 classes.
@@ -180,7 +180,7 @@ A convolutional neural network built from scratch to classify **CIFAR-10** image
 </details>
 
 <details>
-<summary><b>📈 Search Query Anomaly Detection</b> · finds unusual spikes in Google search data</summary>
+<summary><b> Search Query Anomaly Detection</b> · finds unusual spikes in Google search data</summary>
 <br/>
 
 Detects **sudden changes** in what people search for, which helps identify trending topics, news events, errors or abnormal behavior.
@@ -194,7 +194,7 @@ Detects **sudden changes** in what people search for, which helps identify trend
 </details>
 
 <details>
-<summary><b>🌍 Air Quality Analysis</b> · global 2025 AQI trends</summary>
+<summary><b> Air Quality Analysis</b> · global 2025 AQI trends</summary>
 <br/>
 
 Analysis of **2025 air quality data** across global cities, focusing on **PM2.5 and PM10** pollutants.
