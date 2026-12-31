@@ -70,6 +70,22 @@ General-purpose LLMs often give weak answers in specialized domains. This projec
 </details>
 
 <details>
+<summary><b>HireX: Semantic Resume–Job Matching Engine</b> · AI-powered job ranking & campus placement platform</summary>
+<br/>
+
+Most job boards rely on rigid keyword matching that misses relevant roles or relies on brittle web scraping. HireX lets you upload your resume once—**it understands your skills semantically, ranks jobs transparently, and scales to 10,000+ users without scraping.**
+
+- Uses **skill-weighted sentence embeddings** to rank jobs and internships, explain every match score, and highlight exact **skill gaps**
+- **100% legal sourcing:** pulls listings from LinkedIn, Indeed, and Naukri strictly via official aggregator APIs (**JSearch / SerpApi Google Jobs**), user imports, or deep-link searches
+- Includes a dedicated **campus placement (TPO) mode** and links directly to the original application page
+- Built as a **scalable system handling 10,000+ listings/users**
+
+**Stack:** Recommendation System · Deep Learning · LangGraph · Scalable System · JSearch / SerpApi
+
+🔗 [View repository](https://github.com/uday2319/HireX)
+</details>
+
+<details>
 <summary><b> Multi-RAG Application</b> · question answering over research papers</summary>
 <br/>
 
