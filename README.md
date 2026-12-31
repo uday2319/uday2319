@@ -70,7 +70,7 @@ General-purpose LLMs often give weak answers in specialized domains. This projec
 </details>
 
 <details>
-<summary><b> MultiRAG</b> · question answering over research papers</summary>
+<summary><b> Multi-RAG Application</b> · question answering over research papers</summary>
 <br/>
 
 A Retrieval-Augmented Generation system that answers questions about research papers **using only the retrieved text as evidence**, which reduces hallucinated answers.
