@@ -33,7 +33,7 @@ AI/ML enthusiast focused on Deep Learning, NLP, Generative AI, and LLMs. Interes
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 
-### 🚀 Featured Projects
+### 🚀 Featured Projects and Works 
 
 > Click any project to expand it.
 
